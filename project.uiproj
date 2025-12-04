@@ -1,0 +1,6 @@
+{
+  "Name": "DepositEarningsCalculator",
+  "ProjectType": "Process",
+  "Description": " user enters the principal amount, chooses the deposit period, and gets the total  earning at the end of the period. ",
+  "MainFile": "Main.xaml"
+}
